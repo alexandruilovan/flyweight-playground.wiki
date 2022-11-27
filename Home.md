@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/share-common-parts-of-state-between-multiple-objects-bfbb8ddac488)
